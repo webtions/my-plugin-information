@@ -3,7 +3,7 @@ Contributors: themeist, hchouhan
 Donate link: https://themeist.com/plugins/wordpress/my-plugin-information/
 Tags: plugin data, WordPress.org, shortcode, plugin info, directory
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.2
 Stable tag: 1.0.1
 License: GPL-3.0
